@@ -1,5 +1,5 @@
 # DS-803 - Fundamentals of Statistics
-Fall 2023 Term 1 Project - Predictive Bike Share Rentals
+Fall 2022 Term 1 Project - Predictive Bike Share Rentals
 
 Data was derived from: https://archive.ics.uci.edu/ml/datasets.php?format=&task=&att=num&area=&numAtt=&numIns=&type=&sort=nameUp&view=table
 
